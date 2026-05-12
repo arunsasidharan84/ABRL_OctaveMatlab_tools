@@ -2,7 +2,7 @@ function [sleepData] = accs_sleep_StageAnalyser(sleepData,varargin)
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % accs_sleep_StageAnalyser
 % 
-% Center for Consciousness Center, Neurophysiology, NIMHANS
+% Centre for Consciousness Studies, Neurophysiology, NIMHANS
 % 
 % Usage:   [sleepData] = accs_sleep_StageAnalyser(sleepData,output_option)
 % 
@@ -20,7 +20,7 @@ function [sleepData] = accs_sleep_StageAnalyser(sleepData,varargin)
 %   sleepData         = [MATLAB Structure] with results of Sleep analysis
 %                       added
 % 
-% Dependant functions:
+% Dependent functions:
 %   'accs_SplitVec', 'mintersect'
 % 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -57,7 +57,7 @@ function [sleepData] = accs_sleep_StageAnalyser(sleepData,varargin)
 % Modified on: 10 Jan 2014; by Dr Arun Sasidharan; Revision in
 %   sleep-cycle-wise analysis
 % Modified on: 21 Jan 2014; by Dr Arun Sasidharan; Bug fix to avoid
-%   skipping analysis of files witout all stage data.
+%   skipping analysis of files without all stage data.
 % Modified on: 22 Jan 2014; by Dr Arun Sasidharan; Redesigned for use as 
 %   function 
 % Modified on: 30 Mar 2014; by Dr Arun Sasidharan; Revision in
@@ -75,12 +75,12 @@ function [sleepData] = accs_sleep_StageAnalyser(sleepData,varargin)
 %	latency so as to be calculated from N2 onset; Added NREM and REM
 %	transition parameter for each sleep cycle.
 % Modified on: 27 Oct 2015; by Dr Arun Sasidharan; Added stage arousals and 
-%   short awakenings. Corrected sleep onset to ant stage deeper than N1.
+%   short awakenings. Corrected sleep onset to any stage deeper than N1.
 %   Corrected total sleep time to include WASO and added actual sleep time
 %   to include only sleep duration. Corrected percentage duration
 %   calculations. Made stage transitions a per hour measurement so as to 
-%   normalize for sleep duration differnces. Bug fix for sleep cycle
-%   calculation wrt REM cycle duration inclusing adjacent REM blocks. 
+%   normalize for sleep duration differences. Bug fix for sleep cycle
+%   calculation with respect to REM cycle duration, including adjacent REM blocks.
 % Modified on: 03 Aug 2016; by Dr Arun Sasidharan; Made sure stage
 %   transitions/stage arousals/awakenings are 0s even if REM periods  
 %   are absent, so that these can be included in ANOVA design as the cycle 

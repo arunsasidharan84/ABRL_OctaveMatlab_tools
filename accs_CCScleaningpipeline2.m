@@ -1,11 +1,11 @@
 function [EEG,preprocess_log,pipelineoptns] = accs_CCScleaningpipeline2(EEG,varargin)
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % accs_CCScleaningpipeline2
-%   - To clean EEG data using the pilepine followed at CCS
+%   - Clean EEG data using the preprocessing pipeline followed at CCS
 %   - Can work for continuous as well as epoched data
-%   - Added Optimisations for GPU 
+%   - Includes optional GPU optimisations
 % 
-% Usage: [cleanEEG,log,optns] = accs_CCScleaningpipeline(EEG)
+% Usage: [cleanEEG,log,optns] = accs_CCScleaningpipeline2(EEG)
 % 
 % Inputs:
 %       EEG             = EEGLAB structure with original EEG data
@@ -60,7 +60,7 @@ function [EEG,preprocess_log,pipelineoptns] = accs_CCScleaningpipeline2(EEG,vara
 % 
 % Outputs:
 %       EEG             = EEGLAB structure with cleaned EEG data
-%       preprocess_log  = strcuture with details of preprocessing 
+%       preprocess_log  = structure with details of preprocessing
 %       pipelineoptns   = structure with cleaning pipeline options used 
 % 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

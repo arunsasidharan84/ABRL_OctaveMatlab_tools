@@ -2,8 +2,8 @@ function [clean_EEGdata,icainfo] = accs_eyeblinkremoval(EEGdata,srate,chanlist,.
     eyechan,nepochs,nsteps,threshold,removeecg,removecomp)
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % accs_eyeblinkremoval
-%   -   To remove eye artefacts from EEG data using blink detection
-%   followed by ICA and ICALABEL
+%   - Remove eye artefacts from EEG data using blink detection,
+%     followed by ICA and ICALABEL
 % 
 % Usage: clean_EEGdata = accs_eyeblinkremoval(EEGdata,srate,chanlist,eyechan)
 % 
@@ -22,7 +22,7 @@ function [clean_EEGdata,icainfo] = accs_eyeblinkremoval(EEGdata,srate,chanlist,.
 % 
 % Outputs:
 %       clean_EEGdata   = cleaned eeg data matrix [nchan x nsamples]
-%       icainfo         = strcuture with ICA weights after eyeblink removal 
+%       icainfo         = structure with ICA weights after eyeblink removal
 % 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Original author: Aug 2024; Arun Sasidharan, CCS, NIMHANS

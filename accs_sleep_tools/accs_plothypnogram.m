@@ -2,7 +2,7 @@ function accs_plothypnogram(stagelist,varargin)
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% accs_sleep_StageListCreator
 %
-% Center for Consciousness Center, Neurophysiology, NIMHANS
+% Centre for Consciousness Studies, Neurophysiology, NIMHANS
 % 
 % Purpose: Plots sleep stage list into hypnogram
 % 

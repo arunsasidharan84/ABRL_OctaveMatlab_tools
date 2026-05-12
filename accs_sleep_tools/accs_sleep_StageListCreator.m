@@ -15,7 +15,7 @@ function [sleepData] = accs_sleep_StageListCreator(input_fileName)
 % Outputs:
 %   sleepData         = [MATLAB Structure] containing stage list
 % 
-% Dependant functions:
+% Dependent functions:
 %   'accs_ReadEDF'
 % 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

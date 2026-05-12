@@ -6,13 +6,13 @@ function [badsegments,goodmask] = accs_badsegmentdetection(rawdata,srate,noisyOu
 % Inputs:
 %       rawdata             = raw EEG data (channels x timepoints)
 %       srate               = sampling rate
-%       noisyOut            = output of axx_cleanEEG (optional)
+%       noisyOut            = output of accs_cleanEEG (optional)
 %
 % Outputs:
 %       badsegments         = indices of bad EEG segments (default: 1s segments)
 %       goodmask            = samplelevel mask of good segments
 % 
-% Disclaimer:   This code based on parmeters from accs_cleanEEG ("PrepPipeline")
+% Note: This code is based on parameters from accs_cleanEEG ("PrepPipeline").
 %
 % Created on 04 Dec 2017; by Arun Sasidharan
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

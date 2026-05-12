@@ -23,7 +23,7 @@ function [new_epochdata,badchans] = accs_badchandetection(epochdata,method,chanl
 %       new_epochdata 	= cleaned epoch data [nchan x nsamples x trials]
 %       badchans        = indices of bad channels
 % 
-% Disclaimer:   This code based on parmeters from accs_cleanEEG ("PrepPipeline")
+% Note: This code is based on parameters from accs_cleanEEG ("PrepPipeline").
 % 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Original author: Jun 2017; Arun Sasidharan, ABRL

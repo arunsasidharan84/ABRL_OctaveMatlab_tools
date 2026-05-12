@@ -198,7 +198,7 @@ end
 A = cell2mat(tvals);
 B=reshape(B,[nrows,nvars]);
 
-%% Ouputs requested variables
+%% Outputs requested variables
 if nargin>1
     if ~iscell(varnames)
         varnames={varnames};

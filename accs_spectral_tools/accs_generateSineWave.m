@@ -1,15 +1,15 @@
 function [sine_wave,times] = accs_generateSineWave(freq,duration,amp,srate,phaseoffset)
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % accs_generateSineWave
-%   - To generate sine wave
+%   - Generate a sine wave
 % 
 % Usage:    [sine_wave,times] = accs_generateSineWave(freq,time,amp,srate)
 % 
 % Inputs:
-%   freq        = frequency (Hz) of the sinewave
-%   duration    = duration (Secs) of the sinewave
-%   amp         = half wave amplitude (uV) of the sinewave
-%   srate = sampling rate (Hz)
+%   freq        = frequency (Hz) of the sine wave
+%   duration    = duration (seconds) of the sine wave
+%   amp         = half-wave amplitude (uV) of the sine wave
+%   srate       = sampling rate (Hz)
 %   phaseoffset = phase of sine wave at time zero (degrees)
 % 
 % Optional Input

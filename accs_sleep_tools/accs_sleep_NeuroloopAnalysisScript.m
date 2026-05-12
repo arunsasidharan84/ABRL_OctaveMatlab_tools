@@ -1,7 +1,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% accs_sleep_NeuroloopAnalysisScript
 %
-% Center for Consciousness Center, Neurophysiology, NIMHANS
+% Centre for Consciousness Studies, Neurophysiology, NIMHANS
 % 
 % Purpose:  To extract and analyse Neuroloop Gain of Spindle and Delta
 %           using POLYMAN/BESS

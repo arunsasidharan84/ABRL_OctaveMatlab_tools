@@ -17,7 +17,7 @@ function accs_sleep_ScoringEDFCreator(sleepStage_list,output_fileName,varargin)
 %   startdate    = recording start date (default = '01.01.00')
 %   starttime    = recording start time (default = '00.00.00') 
 % 
-% Dependant functions:
+% Dependent functions:
 %   'accs_createEDFheader','accs_SaveEDF'
 % 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

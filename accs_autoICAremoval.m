@@ -20,7 +20,7 @@ function [EEG,icainfo] = accs_autoICAremoval(EEG,threshold,removecomp,complist,m
 % 
 % Outputs:
 %       EEG     	= EEGLAB structure (data cleaned if removecomp is True)
-%       icainfo     = strcuture with ICA weights after artefact detection 
+%       icainfo     = structure with ICA weights after artefact detection
 % 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Original author: Aug 2024; Arun Sasidharan, CCS, NIMHANS
