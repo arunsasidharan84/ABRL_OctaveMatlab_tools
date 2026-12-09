@@ -237,7 +237,7 @@ for step_no = 1:length(pipelineoptns.steps)
                             'BurstRejection','off','Distance','Euclidian');
                         [~,badchan_indx] = setdiff(chanlist,{tempEEG.chanlocs.labels}');                    
                     case 2 % Using statistical thresholds
-                        noisyOut     = abrl_cleanEEG(EEGdata,EEG.srate,EEG.chanlocs,4);
+                        noisyOut     = accs_cleanEEG(EEGdata,EEG.srate,EEG.chanlocs,4);
                         badchan_indx = noisyOut.noisyChannels.all;
                 end
                 
